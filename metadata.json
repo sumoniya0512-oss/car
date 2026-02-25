@@ -1,0 +1,5 @@
+{
+  "name": "ParkFlow - Smart Parking Management",
+  "description": "A streamlined car parking entry and management system with real-time occupancy tracking and automated fee calculation.",
+  "requestFramePermissions": []
+}
